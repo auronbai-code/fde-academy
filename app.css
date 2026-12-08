@@ -4,6 +4,7 @@
   --ac:#8b5cf6; --ac2:#22d3ee; --ok:#22c55e; --bad:#f43f5e; --warn:#f59e0b;
   --r:16px; --sh:0 10px 30px rgba(0,0,0,.35);
   --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-t:env(safe-area-inset-top,0px);
 }
 @media (prefers-color-scheme: light){
   :root.auto{ --bg:#f4f5fb; --bg2:#eceefa; --card:#ffffff; --card2:#f3f2ff; --line:#dcdff2; --tx:#1b1e3a; --tx2:#4b5180; --tx3:#8a8fb5; --sh:0 8px 24px rgba(40,40,90,.10); }
@@ -14,7 +15,7 @@ html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font:15px/1.6 
 body{min-height:100vh;background:radial-gradient(1200px 600px at 10% -10%,rgba(139,92,246,.18),transparent 60%),radial-gradient(900px 500px at 110% 10%,rgba(34,211,238,.12),transparent 60%),var(--bg);background-attachment:fixed}
 button{font:inherit;color:inherit;cursor:pointer}
 a{color:var(--ac2)}
-#app{max-width:880px;margin:0 auto;padding:14px 14px calc(90px + var(--safe-b))}
+#app{max-width:880px;margin:0 auto;padding:calc(14px + var(--safe-t)) 14px calc(90px + var(--safe-b))}
 .top{display:flex;align-items:center;gap:10px;margin:4px 2px 14px}
 .top h1{font-size:19px;margin:0;flex:1;letter-spacing:.5px}
 .top .back{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 12px}
